@@ -605,6 +605,18 @@
       "source": "http://www.wikidata.org/entity/Q51426068"
     },
     {
+      "id": "Q51619032",
+      "name": "cimetière militaire allemand de Gobessart",
+      "type": "UNESCO World Heritage",
+      "city": "",
+      "lat": 48.877666666,
+      "lon": 5.608444444,
+      "website": "",
+      "website_valid": false,
+      "description": "cimetière militaire situé dans la Meuse, en France",
+      "source": "http://www.wikidata.org/entity/Q51619032"
+    },
+    {
       "id": "Q59297166",
       "name": "cimetière militaire allemand de Hohrod-Bärenstall",
       "type": "UNESCO World Heritage",
@@ -699,18 +711,6 @@
       "website_valid": true,
       "description": "cimetière situé dans la Marne, en France",
       "source": "http://www.wikidata.org/entity/Q59594168"
-    },
-    {
-      "id": "Q51619032",
-      "name": "cimetière militaire allemand de St. Mihiel",
-      "type": "UNESCO World Heritage",
-      "city": "",
-      "lat": 48.877666666,
-      "lon": 5.608444444,
-      "website": "",
-      "website_valid": false,
-      "description": "cimetière militaire situé dans la Meuse, en France",
-      "source": "http://www.wikidata.org/entity/Q51619032"
     },
     {
       "id": "Q60162677",
