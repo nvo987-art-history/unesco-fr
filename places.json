@@ -612,7 +612,7 @@
       "lat": 48.079027777,
       "lon": 7.144055555,
       "website": "https://www.volksbund.de/kriegsgraeberstaette/hohrod.html",
-      "website_valid": true,
+      "website_valid": false,
       "description": "cimetière situé dans le Haut-Rhin, en France",
       "source": "http://www.wikidata.org/entity/Q59297166"
     },
@@ -648,7 +648,7 @@
       "lat": 50.342222222,
       "lon": 2.754166666,
       "website": "https://kriegsgraeberstaetten.volksbund.de/friedhof/neuville-stvaast",
-      "website_valid": true,
+      "website_valid": false,
       "description": "cimetière situé dans le Pas-de-Calais, en France",
       "source": "http://www.wikidata.org/entity/Q1850310"
     },
@@ -708,7 +708,7 @@
       "lat": 49.189083333,
       "lon": 4.535944444,
       "website": "https://www.volksbund.de/kriegsgraeberstaette/souain.html",
-      "website_valid": true,
+      "website_valid": false,
       "description": "cimetière situé dans la Marne, en France",
       "source": "http://www.wikidata.org/entity/Q59594168"
     },
@@ -1368,7 +1368,7 @@
       "lat": 47.858820805,
       "lon": 7.150173111,
       "website": "http://www.memorial-hwk.eu/monument-national.php",
-      "website_valid": true,
+      "website_valid": false,
       "description": "mémorial de la Première Guerre mondiale situé dans le Haut-Rhin",
       "source": "http://www.wikidata.org/entity/Q20895234"
     },
